@@ -2,10 +2,29 @@
   "dependencies": {
     "@tailwindcss/postcss": "^4.2.2",
     "postcss": "^8.5.10",
-    "postcss-cli": "^11.0.1",
-    "tailwindcss": "^4.2.2"
+    "postcss-cli": "^11.0.1"
   },
   "scripts": {
-    "build:css": "postcss input.css -o dist/output.css", "dev": "postcss input.css -o dist/output.css --watch"
-  }
+    "build:css": "postcss input.css -o dist/output.css",
+    "dev": "postcss input.css -o dist/output.css --watch"
+  },
+  "name": "darkmodelocalstorage",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {
+    "tailwindcss": "^4.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afzalbare/dark-mode-local-storage.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/afzalbare/dark-mode-local-storage/issues"
+  },
+  "homepage": "https://github.com/afzalbare/dark-mode-local-storage#readme"
 }
